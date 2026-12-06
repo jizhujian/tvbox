@@ -1,0 +1,175 @@
+{
+  "logo": "https://img.freepik.com/free-vector/cute-dolphin-swimming-cartoon-vector-icon-illustration-animal-nature-icon-isolated-flat-vector_138676-12582.jpg?semt=ais_hybrid&w=740&q=80",
+  "sites": [
+    {
+      "key": "金牌APP",
+      "name": "金牌APP",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://github.com/jizhujian/dolphin2/blob/main/py/金牌APP.py"
+    },
+    {
+      "key": "橘汁视频",
+      "name": "橘汁视频",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://github.com/jizhujian/dolphin2/blob/main/py/橘汁视频.py"
+    },
+    {
+      "key": "多多影视",
+      "name": "多多影视",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://github.com/jizhujian/dolphin2/blob/main/py/多多影视.py"
+    },
+    {
+      "key": "热播APP",
+      "name": "热播APP",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://github.com/jizhujian/dolphin2/blob/main/py/热播APP.py"
+    },
+    {
+      "key": "影视大全",
+      "name": "影视大全",
+      "type": 3,
+      "api": "./pyv1/影视大全.py"
+    },
+    {
+      "key": "毒舌影视",
+      "name": "毒舌影视",
+      "type": 3,
+      "api": "./pyv2/毒舌影视.py"
+    },
+    {
+      "key": "可可追剧",
+      "name": "可可追剧",
+      "type": 3,
+      "api": "./pyv2/可可追剧.py"
+    },
+    {
+      "key": "独播库",
+      "name": "独播库",
+      "type": 3,
+      "api": "./pyv2/独播库.py",
+      "filterable": 0
+    },
+    {
+      "key": "4K-AV",
+      "name": "4K-AV",
+      "type": 3,
+      "api": "./pyv2/4K-AV.py"
+    },
+    {
+      "key": "360资源",
+      "name": "360资源",
+      "type": 3,
+      "api": "./pyv2/360资源.py"
+    },
+    {
+      "key": "河豚4K",
+      "name": "河豚4K",
+      "type": 3,
+      "api": "./pyv2/河豚4K.py"
+    },
+    {
+      "key": "北斗影院",
+      "name": "北斗影院",
+      "type": 3,
+      "api": "./pyv2/北斗影院.py"
+    },
+    {
+      "key": "LibVIO",
+      "name": "LibVIO",
+      "type": 3,
+      "api": "./pyv2/LibVIO.py"
+    },
+    {
+      "key": "TVB云播",
+      "name": "TVB云播",
+      "type": 3,
+      "api": "./pyv2/TVB云播.py"
+    },
+    {
+      "key": "大师兄影视",
+      "name": "大师兄影视",
+      "type": 3,
+      "api": "./pyv2/大师兄影视.py"
+    },
+    {
+      "key": "韩小圈",
+      "name": "韩小圈",
+      "type": 3,
+      "api": "./pyv2/韩小圈.py"
+    },
+    {
+      "key": "华视影院",
+      "name": "华视影院",
+      "type": 3,
+      "api": "./pyv2/华视影院.py"
+    },
+    {
+      "key": "猫又影视",
+      "name": "猫又影视",
+      "type": 3,
+      "api": "./pyv2/猫又影视.py"
+    },
+    {
+      "key": "魔法影视",
+      "name": "魔法影视",
+      "type": 3,
+      "api": "./pyv2/魔法影视.py"
+    },
+    {
+      "key": "奇优影院",
+      "name": "奇优影院",
+      "type": 3,
+      "api": "./pyv2/奇优影院.py"
+    },
+    {
+      "key": "阿福影视",
+      "name": "阿福影视",
+      "type": 3,
+      "api": "./pyv2/阿福影视.py"
+    },
+    {
+      "key": "咸鱼影视",
+      "name": "咸鱼影视",
+      "type": 3,
+      "api": "./pyv2/咸鱼影视.py"
+    },
+    {
+      "key": "饭搭子影视",
+      "name": "饭搭子影视",
+      "type": 3,
+      "api": "./pyv2/饭搭子影视.py"
+    },
+    {
+      "key": "茶杯狐",
+      "name": "茶杯狐",
+      "type": 3,
+      "api": "./pyv2/茶杯狐.py"
+    },
+    {
+      "key": "荐片",
+      "name": "荐片",
+      "type": 3,
+      "api": "./pyv2/荐片.py"
+    },
+    {
+      "key": "看看鸭",
+      "name": "看看鸭",
+      "type": 3,
+      "api": "./pyv2/看看鸭.py"
+    },
+    {
+      "key": "奈飞工厂",
+      "name": "奈飞工厂",
+      "type": 3,
+      "api": "./pyv2/奈飞工厂.py"
+    },
+    {
+      "key": "直播电视",
+      "name": "直播电视",
+      "type": 3,
+      "api": "./pyv2/直播电视.py",
+      "searchable": 0
+    }
+  ]
+}

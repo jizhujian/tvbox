@@ -1,0 +1,103 @@
+{
+  "logo": "https://img.freepik.com/free-vector/cute-dolphin-swimming-cartoon-vector-icon-illustration-animal-nature-icon-isolated-flat-vector_138676-12582.jpg?semt=ais_hybrid&w=740&q=80",
+  "sites": [
+    {
+      "key": "豆瓣",
+      "name": "豆瓣",
+      "type": 3,
+      "api": "./pyv1/豆瓣.py",
+      "indexs": 1
+    },
+    {
+      "key": "瓜子APP",
+      "name": "瓜子APP",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://github.com/jizhujian/dolphin2/blob/main/py/瓜子APP.py"
+    },
+    {
+      "key": "金牌APP",
+      "name": "金牌APP",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://github.com/jizhujian/dolphin2/blob/main/py/金牌APP.py"
+    },
+    {
+      "key": "橘汁视频",
+      "name": "橘汁视频",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://github.com/jizhujian/dolphin2/blob/main/py/橘汁视频.py"
+    },
+    {
+      "key": "开端影视",
+      "name": "开端影视",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://github.com/jizhujian/dolphin2/blob/main/py/开端影视.py"
+    },
+    {
+      "key": "厂长影视",
+      "name": "厂长影视",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://github.com/jizhujian/dolphin2/blob/main/py/厂长影视.py"
+    },
+    {
+      "key": "独播库",
+      "name": "独播库",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://github.com/jizhujian/dolphin2/blob/main/py/独播库.py"
+    },
+    {
+      "key": "华数TV",
+      "name": "华数TV",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://github.com/jizhujian/dolphin2/blob/main/py/华数TV.py"
+    },
+    {
+      "key": "饭搭子影视",
+      "name": "饭搭子影视",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://github.com/jizhujian/dolphin2/blob/main/py/饭搭子影视.py"
+    },
+    {
+      "key": "多多影视",
+      "name": "多多影视",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://github.com/jizhujian/dolphin2/blob/main/py/多多影视.py"
+    },
+    {
+      "key": "韩小圈",
+      "name": "韩小圈",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://github.com/jizhujian/dolphin2/blob/main/py/韩小圈.py"
+    },
+    {
+      "key": "热播APP",
+      "name": "热播APP",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://github.com/jizhujian/dolphin2/blob/main/py/热播APP.py"
+    },
+    {
+      "key": "农民影视",
+      "name": "农民影视",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://github.com/jizhujian/dolphin2/blob/main/py/农民影视.py"
+    },
+    {
+      "key": "6080影视",
+      "name": "6080影视",
+      "type": 3,
+      "api": "./pyv1/6080影视.py"
+    },
+    {
+      "key": "影视大全",
+      "name": "影视大全",
+      "type": 3,
+      "api": "./pyv1/影视大全.py"
+    },
+    {
+      "key": "咖啡体育直播",
+      "name": "咖啡体育直播",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://github.com/jizhujian/dolphin2/blob/main/py/咖啡直播.py",
+      "searchable": 0
+    }
+  ]
+}
