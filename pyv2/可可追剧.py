@@ -1,4 +1,3 @@
-# 可可追剧 FongMi 爬虫 v1.1.0（Kavi，2026-12-03）
 import gzip
 import re
 import urllib.parse
@@ -11,7 +10,7 @@ except Exception:
         pass
 
 HOST = "https://www.kkys20.com"
-IMAGE_HOST = "https://vres.cyscyy.com"
+IMAGE_HOST = "https://vres.jzxjlj.com"
 WORKER = "https://huangguo-parser.yishengheqiu7679.workers.dev"
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36"
 PAGE_SIZE = 18
@@ -82,6 +81,7 @@ TYPES = {
         "儿童",
         "搞笑",
         "爱情",
+#‍​​‌‌‌​​​​​‌‌​‌‌‌​​‌‌​‌​​​​‌‌​​​‌​​‌‌‌​​‌​​‌‌‌​​​​​‌‌​‌​​​​‌‌​​‌​​​‌‌‌​​​​​‌‌​​‌​‍
         "家庭",
         "短片",
         "热血",
@@ -287,6 +287,7 @@ CLASS_IDS = [
 def _filter_options(values):
     opts = [{
         "n": "全部",
+#‍​​‌‌‌​​​​​‌‌​‌‌‌​​‌‌​‌​​​​‌‌​​​‌​​‌‌‌​​‌​​‌‌‌​​​​​‌‌​‌​​​​‌‌​​‌​​​‌‌‌​​​​​‌‌​​‌​‍
         "v": "",
     }]
     for v in values:
@@ -417,7 +418,7 @@ def _fix_pic(pic):
         abs_url = IMAGE_HOST + u
     else:
         abs_url = IMAGE_HOST + "/" + u
-    return WORKER + "/raw?url=" + urllib.parse.quote(abs_url, safe="")
+    return abs_url
 
 
 def _first_real_pic(block):
@@ -512,6 +513,7 @@ class Spider(BaseSpider):
                 return {
                     "code": 0,
                     "text": "",
+#‍​​‌‌‌​​​​​‌‌​‌‌‌​​‌‌​‌​​​​‌‌​​​‌​​‌‌‌​​‌​​‌‌‌​​​​​‌‌​‌​​​​‌‌​​‌​​​‌‌‌​​​​​‌‌​​‌​‍
                 }
             code = resp.get("code", 0)
             raw = resp.get("content", b"")
@@ -738,6 +740,7 @@ class Spider(BaseSpider):
     def _parse_detail(self, html, vid):
         title = ""
         title_block = _grab(html, r'<div class="detail-title">([\s\S]*?)</div>')
+#‍​​‌‌‌​​​​​‌‌​‌‌‌​​‌‌​‌​​​​‌‌​​​‌​​‌‌‌​​‌​​‌‌‌​​​​​‌‌​‌​​​​‌‌​​‌​​​‌‌‌​​​​​‌‌​​‌​‍
         if title_block:
             strongs = [s.strip() for s in re.findall(r"<strong>([^<]*)</strong>", title_block) if s.strip()]
             if len(strongs) >= 2:
@@ -943,6 +946,7 @@ class Spider(BaseSpider):
             "Origin": HOST,
         }
         if not url:
+#‍​​‌‌‌​​​​​‌‌​‌‌‌​​‌‌​‌​​​​‌‌​​​‌​​‌‌‌​​‌​​‌‌‌​​​​​‌‌​‌​​​​‌‌​​‌​​​‌‌‌​​​​​‌‌​​‌​‍
             return {
                 "parse": 0,
                 "msg": "播放地址解析失败",

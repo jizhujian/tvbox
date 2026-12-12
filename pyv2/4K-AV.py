@@ -1,4 +1,5 @@
 # 4K-AV FongMi 爬虫 v1.1.0（Rocky，2026-12-02）
+#‍​​‌‌‌​​​​​‌‌​‌‌‌​​‌‌​‌​​​​‌‌​​​‌​​‌‌‌​​‌​​‌‌‌​​​​​‌‌​‌​​​​‌‌​​‌​​​‌‌‌​​​​​‌‌​​‌​‍
 import html as html_lib
 import json
 import re
@@ -41,6 +42,7 @@ class Spider(BaseSpider):
     ]
     TAG_MAP = {
         "home": "/",
+#‍​​‌‌‌​​​​​‌‌​‌‌‌​​‌‌​‌​​​​‌‌​​​‌​​‌‌‌​​‌​​‌‌‌​​​​​‌‌​‌​​​​‌‌​​‌​​​‌‌‌​​​​​‌‌​​‌​‍
         "tv": "/tv/",
         "movie": "/movie/",
         "tag_guocanju": "/tag/%E5%89%A7%E6%83%85/",
@@ -147,6 +149,7 @@ class Spider(BaseSpider):
 
     def _extract_image(self, block_html, href):
         for pat in self.IMG_PATTERNS:
+#‍​​‌‌‌​​​​​‌‌​‌‌‌​​‌‌​‌​​​​‌‌​​​‌​​‌‌‌​​‌​​‌‌‌​​​​​‌‌​‌​​​​‌‌​​‌​​​‌‌‌​​​​​‌‌​​‌​‍
             m = pat.search(block_html or "")
             if m:
                 img = m.group(1).strip()
@@ -265,6 +268,7 @@ class Spider(BaseSpider):
                         eps[href] = {"order": ep_num, "label": label, "href": href}
                         order.append(href)
         if vod_id not in eps:
+#‍​​‌‌‌​​​​​‌‌​‌‌‌​​‌‌​‌​​​​‌‌​​​‌​​‌‌‌​​‌​​‌‌‌​​​​​‌‌​‌​​​​‌‌​​‌​​​‌‌‌​​​​​‌‌​​‌​‍
             slug = vod_id.rstrip("/").split("/")[-1]
             ms = re.search(r"(?:s(\d+))?e(?:p)?(\d+)", slug, re.I)
             self_order = int(ms.group(2)) if ms else 1
@@ -382,6 +386,7 @@ class Spider(BaseSpider):
             text = self._summary_field(part)
             if text:
                 clean_parts.append(text)
+#‍​​‌‌‌​​​​​‌‌​‌‌‌​​‌‌​‌​​​​‌‌​​​‌​​‌‌‌​​‌​​‌‌‌​​​​​‌‌​‌​​​​‌‌​​‌​​​‌‌‌​​​​​‌‌​​‌​‍
         while clean_parts:
             body = " · ".join(clean_parts)
             if not self._banned(body):
@@ -488,6 +493,7 @@ class Spider(BaseSpider):
             data = json.loads(raw)
             if isinstance(data, dict):
                 play_path = str(data.get("playPath") or "").strip()
+#‍​​‌‌‌​​​​​‌‌​‌‌‌​​‌‌​‌​​​​‌‌​​​‌​​‌‌‌​​‌​​‌‌‌​​​​​‌‌​‌​​​​‌‌​​‌​​​‌‌‌​​​​​‌‌​​‌​‍
         except Exception:
             pass
         target = play_path if play_path.startswith("http") else self.host + ("" if play_path.startswith("/") else "/") + play_path

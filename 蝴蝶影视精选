@@ -2,6 +2,13 @@
   "logo": "https://img.freepik.com/free-vector/cute-dolphin-swimming-cartoon-vector-icon-illustration-animal-nature-icon-isolated-flat-vector_138676-12582.jpg?semt=ais_hybrid&w=740&q=80",
   "sites": [
     {
+      "key": "豆瓣",
+      "name": "豆瓣",
+      "type": 3,
+      "api": "./pyv2/豆瓣.py",
+      "indexs": 1
+    },
+    {
       "key": "金牌APP",
       "name": "金牌APP",
       "type": 3,

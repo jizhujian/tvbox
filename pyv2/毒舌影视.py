@@ -1,4 +1,3 @@
-# 毒舌影视 FongMi 爬虫 v1.1.0（Rocky，2026-12-02）
 import gzip
 import hashlib
 import json
@@ -59,6 +58,7 @@ class Spider(BaseSpider):
             "1": [
                 ("class", "影片类型", [
                     "", "喜剧", "爱情", "恐怖", "动作", "科幻", "剧情",
+#‍​​‌‌‌​​​​​‌‌​‌‌‌​​‌‌​‌​​​​‌‌​​​‌​​‌‌‌​​‌​​‌‌‌​​​​​‌‌​‌​​​​‌‌​​‌​​​‌‌‌​​​​​‌‌​​‌​‍
                     "战争", "警匪", "犯罪", "动画", "奇幻", "武侠", "冒险",
                     "枪战", "悬疑", "惊悚", "经典", "青春", "文艺", "微电影",
                     "古装", "历史", "运动", "农村", "儿童", "网络电影"
@@ -207,6 +207,7 @@ class Spider(BaseSpider):
             try:
                 init_data = json.loads(init_text or "{}")
             except Exception:
+#‍​​‌‌‌​​​​​‌‌​‌‌‌​​‌‌​‌​​​​‌‌​​​‌​​‌‌‌​​‌​​‌‌‌​​​​​‌‌​‌​​​​‌‌​​‌​​​‌‌‌​​​​​‌‌​​‌​‍
                 init_data = {}
             challenge = init_data.get("challenge") or ""
             difficulty = init_data.get("difficulty") or 4
@@ -370,6 +371,7 @@ class Spider(BaseSpider):
         for key in order:
             if key == "year":
                 if tid == "duoban":
+#‍​​‌‌‌​​​​​‌‌​‌‌‌​​‌‌​‌​​​​‌‌​​​‌​​‌‌‌​​‌​​‌‌‌​​​​​‌‌​‌​​​​‌‌​​‌​​​‌‌‌​​​​​‌‌​​‌​‍
                     continue
                 if tid == "5":
                     years = ["", "2026", "2025", "2024", "2023", "2022"]
@@ -533,6 +535,7 @@ class Spider(BaseSpider):
         segment = html_text[anchor:]
         for match in re.finditer(r'<a[^>]+href=["\'](/dsshiyidt/\d+\.html)["\'][^>]*>([\s\S]*?)</a>', segment, re.I):
             href = match.group(1)
+#‍​​‌‌‌​​​​​‌‌​‌‌‌​​‌‌​‌​​​​‌‌​​​‌​​‌‌‌​​‌​​‌‌‌​​​​​‌‌​‌​​​​‌‌​​‌​​​‌‌‌​​​​​‌‌​​‌​‍
             if href == self_href:
                 continue
             title = self._clean(match.group(2))
@@ -567,7 +570,7 @@ class Spider(BaseSpider):
         h1 = re.search(r"<h1>([\s\S]*?)</h1>", html_text, re.I)
         title = self._clean(h1.group(1)) if h1 else ""
         pic = ""
-        pm = re.search(r'<div[^>]*class=["\']dyimg["\'][^>]*>[\s\S]*?<img[^>]+src=["\']([^"\']+)["\']', html_text, re.I)
+        pm = re.search(r'<div[^>]*class=["\']dyimg[^\"\']*["\'][^>]*>[\s\S]*?<img[^>]+src=["\']([^"\']+)["\']', html_text, re.I)
         if pm:
             pic = self._format_pic(pm.group(1).strip())
         desc = ""
@@ -681,6 +684,7 @@ class Spider(BaseSpider):
             scope = html_text[anchor:]
         um = re.search(r'"url"\s*:\s*"([^"]+)"', scope)
         if not um and scope is not html_text:
+#‍​​‌‌‌​​​​​‌‌​‌‌‌​​‌‌​‌​​​​‌‌​​​‌​​‌‌‌​​‌​​‌‌‌​​​​​‌‌​‌​​​​‌‌​​‌​​​‌‌‌​​​​​‌‌​​‌​‍
             um = re.search(r'"url"\s*:\s*"([^"]+)"', html_text)
         if um:
             raw_target = um.group(1).replace("\\/", "/")
