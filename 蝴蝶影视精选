@@ -28,12 +28,6 @@
       "api": "https://gh-proxy.org/https://github.com/jizhujian/dolphin2/blob/main/py/橘汁视频.py"
     },
     {
-      "key": "多多影视",
-      "name": "多多影视",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/jizhujian/dolphin2/blob/main/py/多多影视.py"
-    },
-    {
       "key": "热播APP",
       "name": "热播APP",
       "type": 3,
@@ -89,18 +83,6 @@
       "api": "./pyv2/北斗影院.py"
     },
     {
-      "key": "LibVIO",
-      "name": "LibVIO",
-      "type": 3,
-      "api": "./pyv2/LibVIO.py"
-    },
-    {
-      "key": "TVB云播",
-      "name": "TVB云播",
-      "type": 3,
-      "api": "./pyv2/TVB云播.py"
-    },
-    {
       "key": "大师兄影视",
       "name": "大师兄影视",
       "type": 3,
@@ -117,12 +99,6 @@
       "name": "华视影院",
       "type": 3,
       "api": "./pyv2/华视影院.py"
-    },
-    {
-      "key": "猫又影视",
-      "name": "猫又影视",
-      "type": 3,
-      "api": "./pyv2/猫又影视.py"
     },
     {
       "key": "魔法影视",
@@ -147,12 +123,6 @@
       "name": "咸鱼影视",
       "type": 3,
       "api": "./pyv2/咸鱼影视.py"
-    },
-    {
-      "key": "饭搭子影视",
-      "name": "饭搭子影视",
-      "type": 3,
-      "api": "./pyv2/饭搭子影视.py"
     },
     {
       "key": "茶杯狐",
