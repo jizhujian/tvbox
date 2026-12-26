@@ -9,10 +9,10 @@
       "indexs": 1
     },
     {
-      "key": "瓜子APP",
-      "name": "瓜子APP",
+      "key": "瓜子影视",
+      "name": "瓜子影视",
       "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/jizhujian/dolphin2/blob/main/py/瓜子APP.py"
+      "api": "./pyv1/瓜子影视.py"
     },
     {
       "key": "金牌APP",
