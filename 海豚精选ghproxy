@@ -9,10 +9,10 @@
       "indexs": 1
     },
     {
-      "key": "瓜子APP",
-      "name": "瓜子APP",
+      "key": "瓜子影视",
+      "name": "瓜子影视",
       "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/jizhujian/dolphin2/blob/main/py/瓜子APP.py"
+      "api": "./pyv1/瓜子影视.py"
     },
     {
       "key": "金牌APP",
@@ -51,18 +51,6 @@
       "api": "https://gh-proxy.org/https://github.com/jizhujian/dolphin2/blob/main/py/华数TV.py"
     },
     {
-      "key": "饭搭子影视",
-      "name": "饭搭子影视",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/jizhujian/dolphin2/blob/main/py/饭搭子影视.py"
-    },
-    {
-      "key": "多多影视",
-      "name": "多多影视",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/jizhujian/dolphin2/blob/main/py/多多影视.py"
-    },
-    {
       "key": "韩小圈",
       "name": "韩小圈",
       "type": 3,
@@ -81,23 +69,10 @@
       "api": "https://gh-proxy.org/https://github.com/jizhujian/dolphin2/blob/main/py/农民影视.py"
     },
     {
-      "key": "6080影视",
-      "name": "6080影视",
-      "type": 3,
-      "api": "./pyv1/6080影视.py"
-    },
-    {
       "key": "影视大全",
       "name": "影视大全",
       "type": 3,
       "api": "./pyv1/影视大全.py"
-    },
-    {
-      "key": "咖啡体育直播",
-      "name": "咖啡体育直播",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/jizhujian/dolphin2/blob/main/py/咖啡直播.py",
-      "searchable": 0
     }
   ]
 }
