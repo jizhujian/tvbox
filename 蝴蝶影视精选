@@ -28,16 +28,22 @@
       "api": "https://gh-proxy.org/https://github.com/jizhujian/dolphin2/blob/main/py/橘汁视频.py"
     },
     {
-      "key": "热播APP",
-      "name": "热播APP",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/jizhujian/dolphin2/blob/main/py/热播APP.py"
-    },
-    {
       "key": "影视大全",
       "name": "影视大全",
       "type": 3,
       "api": "./pyv1/影视大全.py"
+    },
+    {
+      "key": "金牌影视",
+      "name": "金牌影视",
+      "type": 3,
+      "api": "./pyv2/金牌影视.py"
+    },
+    {
+      "key": "热播影视",
+      "name": "热播影视",
+      "type": 3,
+      "api": "./pyv2/热播影视.py"
     },
     {
       "key": "毒舌影视",
@@ -50,6 +56,18 @@
       "name": "可可追剧",
       "type": 3,
       "api": "./pyv2/可可追剧.py"
+    },
+    {
+      "key": "新闪雷",
+      "name": "新闪雷",
+      "type": 3,
+      "api": "./pyv2/新闪雷.py"
+    },
+    {
+      "key": "厂长资源",
+      "name": "厂长资源",
+      "type": 3,
+      "api": "./pyv2/厂长资源.py"
     },
     {
       "key": "独播库",
