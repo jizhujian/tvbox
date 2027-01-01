@@ -1,7 +1,7 @@
 # 金牌影视 FongMi 爬虫 v1.0.0（蝴蝶影视，2026-12-28）
 DEFAULT_EXT = {'_site': '金牌影视',
  'adapter': 'jpys',
- 'url': 'https://www.sunnafh.com,https://m.sizhengxt.com,https://m.jiabaide.cn'}
+ 'url': 'https://www.sunnafh.com,https://m.sizhengxt.com,https://m.jiabaide.cn,https://www.lwdys.com'}
 import hashlib
 
 
@@ -489,7 +489,7 @@ class Spider(BaseSpider):
             or self.settings.get("url")
             or self.settings.get("host")
             or "https://www.sunnafh.com,https://m.sizhengxt.com,"
-               "https://m.jiabaide.cn"
+               "https://m.jiabaide.cn,https://www.lwdys.com"
         )
         return [
             trim_slash(item) for item in raw.split(",") if item

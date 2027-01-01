@@ -16,12 +16,6 @@
       "api": "./pyv1/瓜子影视.py"
     },
     {
-      "key": "金牌APP",
-      "name": "金牌APP",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/jizhujian/dolphin2/blob/main/py/金牌APP.py"
-    },
-    {
       "key": "橘汁视频",
       "name": "橘汁视频",
       "type": 3,
@@ -34,10 +28,10 @@
       "api": "./pyv1/影视大全.py"
     },
     {
-      "key": "金牌影视",
-      "name": "金牌影视",
+      "key": "金牌影院",
+      "name": "金牌影院",
       "type": 3,
-      "api": "./pyv2/金牌影视.py"
+      "api": "./pyv2/金牌影院.py"
     },
     {
       "key": "热播影视",
